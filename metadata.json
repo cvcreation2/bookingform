@@ -1,0 +1,5 @@
+{
+  "name": "DJ Auto Rental Application",
+  "description": "A professional, multi-step car rental application form with identity verification, insurance logic, and digital signature capabilities.",
+  "requestFramePermissions": []
+}
